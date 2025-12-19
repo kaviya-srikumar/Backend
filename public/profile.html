@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Student Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h2>Student Result Portal</h2>
+  <a href="login.html" onclick="logout()">Logout</a>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h3>Student Information</h3>
+    <p><b>Name:</b> <span id="studentName"></span></p>
+    <p><b>Roll No:</b> <span id="studentRoll"></span></p>
+  </div>
+
+  <div class="card">
+    <h3>Marks</h3>
+    <table>
+      <tbody>
+      <tr><td>Tamil</td><td id="Tamil"></td></tr>
+      <tr><td>English</td><td id="English"></td></tr>
+      <tr><td>Maths</td><td id="Maths"></td></tr>
+      <tr><td>Science</td><td id="Science"></td></tr>
+      <tr><td>Social Science</td><td id="Socialscience"></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <h3>Result Summary</h3>
+    <p><b>Total:</b> <span id="total"></span></p>
+    <p><b>Average:</b> <span id="average"></span></p>
+    <p><b>Grade:</b> <span id="grade"></span></p>
+    <p><b>Status:</b> <span id="status"></span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
